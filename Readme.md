@@ -1,15 +1,33 @@
-# **Welcome to My Repository! 🚀**
-<!-- Motivational Purpose -->
-> * **Message** : Learn and Build something Great ⚡
+# Daniyal aur Tailwind
 
-## **How to Get Started 💻**
-<!-- Answer -->
-> 1. Clone the **repo** : `git clone https://github.com/daniyalaurcode/Daniyal-aur-Tailwind.git`
+A frontend development project for learning and building responsive web interfaces with Tailwind CSS.
 
-> 2. Navigate to the **project folder** : `cd 2_Build_With_Tailwind`
+## Overview
 
-> 3. Install **dependencies** : `npm install`
+This repository provides a practical space to explore utility-first CSS, develop reusable interface sections, and improve frontend development skills.
 
-> 4. Contribute by adding new sections to the website and receive credit for your work 💖
+## Technology stack
 
-> 5. Now **Enjoy**! 😊
+- HTML and CSS
+- Tailwind CSS 3.x
+- Node.js and npm for dependency management
+
+## Getting started
+
+Install Node.js and npm, then clone the repository and install its dependencies:
+
+```bash
+git clone https://github.com/codeaurdaniyal/Daniyal-aur-Tailwind.git
+cd Daniyal-aur-Tailwind/2_Build_With_Tailwind
+npm install
+```
+
+Open the project files in your preferred code editor. The current package configuration declares Tailwind CSS but does not define an npm start or build script.
+
+## Contributing
+
+Suggestions and improvements are welcome. Open an issue to discuss an idea, or fork the repository and submit a pull request with a focused change and a clear description.
+
+## Maintainer
+
+[Daniyal Saleem (@codeaurdaniyal)](https://github.com/codeaurdaniyal)
